@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+llm:
+  provider: "openai" # or "anthropic"
+  api_key: "your-api-key"
+  model: "gpt-4-turbo"
+
+qdrant:
+  host: "localhost"
+  port: 6333
